@@ -1,0 +1,52 @@
+# Ren'Py compiled files
+*.rpyc
+*.rpyb
+*.rpymc
+
+# Saves and cache
+game/cache/
+game/saves/
+cache/
+saves/
+
+# Logs and debugging
+log.txt
+errors.txt
+traceback.txt
+project_inventory.txt
+
+# Build distributions
+*-dists/
+*.zip
+*.tar.bz2
+*.rpa
+
+# Screenshots
+screenshot*.png
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Backup files
+*.bak
+*.old
+*~
+
+# Internal development documentation
+game/docs/
