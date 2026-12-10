@@ -29,7 +29,6 @@ init python:
 
 
 # MUSIC - EVERYDAY LIFE
-# ==========================================
 
 define audio.main_theme = "audio/music/main_theme.mp3"
 define audio.school_days = "audio/music/school_days.mp3"
