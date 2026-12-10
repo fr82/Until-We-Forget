@@ -1,5 +1,3 @@
-
-# ==========================================
 # UNTIL WE FORGET
 # Audio Definitions and Channel Management
 # ==========================================
