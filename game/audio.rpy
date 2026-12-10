@@ -40,7 +40,6 @@ define audio.comedy = "audio/music/comedy.mp3"
 
 
 # MUSIC - CHARACTER THEMES
-# ==========================================
 
 define audio.hana_theme = "audio/music/hana_theme.mp3"
 define audio.reina_theme = "audio/music/reina_theme.mp3"
