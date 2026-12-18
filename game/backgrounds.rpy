@@ -21,7 +21,7 @@ image bg clubroom_sunset = Transform("images/backgrounds/bg_clubroom_sunset.png"
 image bg rooftop_sunset = Transform("images/backgrounds/bg_rooftop_sunset.png", xysize=(1920, 1080))
 image bg courtyard_sunset = Transform("images/backgrounds/bg_courtyard_sunset.png", xysize=(1920, 1080))
 
-# Nighttime and morning backgrounds
+# Night time and morning backgrounds
 
 image bg corridor_night = Transform("images/backgrounds/bg_corridor_night.png", xysize=(1920, 1080))
 image bg school_entrance_night = Transform("images/backgrounds/bg_school_entrance_night.png", xysize=(1920, 1080))
