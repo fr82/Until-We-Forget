@@ -14,7 +14,7 @@ default player_name = "You"
 
 #-----------------------------------------------
 # DIALOGUE SOUND PREFERENCES
-# ==========================================
+#-----------------------------------------------
 
 default persistent.dialogue_sounds = True
 
