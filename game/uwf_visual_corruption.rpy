@@ -1,4 +1,4 @@
-# Until We Forget - optional visual corruption overlay.
+# Until We Forget: optional visual corruption overlay.
 # No new assets, persistent state or gameplay changes.
 
 transform uwf_distortion_drift:
