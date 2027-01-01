@@ -5,7 +5,7 @@ label uwf_epilogue:
     with fade
     centered "Epilogue\nTomorrow"
     play music audio.true_ending fadein 3.0 fadeout 1.0 if_changed
-    "When I opened my eyes, I was twenty-five again."
+    "When I opened my eyes, I was twenty five again."
     "The room was quiet. Beyond the window, the city was waking up."
     "I checked the date. It was the day after I had entered ELYSIUM."
     "For once, the date had changed."
