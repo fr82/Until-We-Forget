@@ -1,4 +1,4 @@
-# Until We Forget - Real world epilogue and permanent completion.
+# Until We Forget: Real world epilogue and permanent completion.
 label uwf_epilogue:
     $ uwf_set_scene("tomorrow")
     scene black
