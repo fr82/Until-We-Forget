@@ -1,4 +1,4 @@
-# Until We Forget - Beautiful Lie
+# Until We Forget: Beautiful Lie
 label uwf_false_ending:
     $ uwf_set_scene("beautiful_lie")
     stop ambience fadeout 1.0
